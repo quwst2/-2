@@ -16,7 +16,7 @@ with col2:
     )
 with col3:
     label = "増加割合 k" if g == 1 else "加速度 q"
-    val = st.number_input(label, min_value=0.1, value=2.0, step=0.5)
+    val = st.number_input(label, min_value=0.1, value=6.0, step=0.5)
 
 times = []
 cars = []
