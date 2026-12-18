@@ -25,7 +25,7 @@ while i < 200:
     L = 2 * (i + 1)
     T = (3 * L / val) ** (1 / 3) if g == 1 else (2 * L / val) ** (1 / 2)
     times.append(T)
-    t_delay = times[0] * i
+    t_delay = times[0] * i * (1 / 2 )
     t_cross = times[0] if i == 0 else t_delay + times[i]
     cars.append({
         "num": i + 1,
